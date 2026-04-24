@@ -1,0 +1,30 @@
+[
+  {
+    "id": "california-sunset",
+    "badge": "Top Rated",
+    "title": "California Sunset/Twilight Boat Cruise",
+    "location": "Manchester, England",
+    "meta": "2 day 3 nights • 4–6 guest",
+    "price": "$48.25",
+    "image": "/images/tour-1.png"
+  },
+  {
+    "id": "nyc-food",
+    "badge": "Best Sale",
+    "title": "NYC: Food Tastings and Culture Tour",
+    "location": "Manchester, England",
+    "meta": "3 day 3 nights • 4–6 guest",
+    "price": "$17.32",
+    "image": "/images/tour-2.png"
+  },
+  {
+    "id": "grand-canyon",
+    "badge": "25% Off",
+    "title": "Grand Canyon Horseshoe Bend 2 days",
+    "location": "Manchester, England",
+    "meta": "7 day 8 nights • 4–6 guest",
+    "price": "$15.63",
+    "image": "/images/tour-3.png"
+  }
+]
+

@@ -1,0 +1,35 @@
+[
+  {
+    "id": "hotel-california",
+    "title": "California Sunset/Twilight Boat Cruise",
+    "location": "Manchester, England",
+    "price": "$48.25",
+    "rating": 5,
+    "image": "/images/tour-1.png"
+  },
+  {
+    "id": "hotel-nyc",
+    "title": "NYC: Food Tastings and Culture Tour",
+    "location": "Manchester, England",
+    "price": "$17.32",
+    "rating": 5,
+    "image": "/images/tour-2.png"
+  },
+  {
+    "id": "hotel-grand",
+    "title": "Grand Canyon Horseshoe Bend 2 days",
+    "location": "Manchester, England",
+    "price": "$15.63",
+    "rating": 5,
+    "image": "/images/tour-3.png"
+  },
+  {
+    "id": "hotel-california-2",
+    "title": "California Sunset/Twilight Boat Cruise",
+    "location": "Manchester, England",
+    "price": "$48.25",
+    "rating": 5,
+    "image": "/images/tour-1.png"
+  }
+]
+

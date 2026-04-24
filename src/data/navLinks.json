@@ -1,0 +1,9 @@
+[
+  { "label": "Home", "href": "/" },
+  { "label": "Tours", "href": "/tours" },
+  { "label": "Hotels", "href": "/hotels" },
+  { "label": "Blog", "href": "/blog" },
+  { "label": "About", "href": "/about" },
+  { "label": "Contact", "href": "/contact" }
+]
+

@@ -1,0 +1,45 @@
+[
+  {
+    "id": "venice",
+    "title": "Venice",
+    "image": "/images/dest-venice.png",
+    "tours": "356 Tours"
+  },
+  {
+    "id": "amsterdam",
+    "title": "Amsterdam",
+    "image": "/images/dest-amsterdam.png",
+    "tours": "356 Tours"
+  },
+  {
+    "id": "budapest",
+    "title": "Budapest",
+    "image": "/images/dest-budapest.png",
+    "tours": "356 Tours"
+  },
+  {
+    "id": "lisbon",
+    "title": "Lisbon",
+    "image": "/images/dest-lisbon.png",
+    "tours": "356 Tours"
+  },
+  {
+    "id": "london",
+    "title": "London",
+    "image": "/images/dest-london.png",
+    "tours": "356 Tours"
+  },
+  {
+    "id": "ottawa",
+    "title": "Ottawa",
+    "image": "/images/dest-ottawa.png",
+    "tours": "356 Tours"
+  },
+  {
+    "id": "paris",
+    "title": "Paris",
+    "image": "/images/dest-paris.png",
+    "tours": "356 Tours"
+  }
+]
+

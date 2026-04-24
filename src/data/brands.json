@@ -1,0 +1,9 @@
+[
+  { "id": "casa", "name": "CASA", "image": "/images/CASA.png" },
+  { "id": "egyptair", "name": "EgyptAir", "image": "/images/EgyptAir.png" },
+  { "id": "cubana", "name": "Cubana", "image": "/images/Cubana-de-Aviacion.png" },
+  { "id": "delta", "name": "Delta", "image": "/images/delta_c_r.png" },
+  { "id": "ata", "name": "ATA Airlines", "image": "/images/ata-airlines.png" },
+  { "id": "westjet", "name": "WestJet", "image": "/images/westjet_airlines.png" },
+  { "id": "abx", "name": "ABX Air", "image": "/images/ABX-Air.png" }
+]

@@ -1,0 +1,25 @@
+[
+  {
+    "id": "trip-special",
+    "title": "We Make Every Trips Special",
+    "cta": "View More",
+    "image": "/images/promo-1.png",
+    "tone": "blue"
+  },
+  {
+    "id": "limited-offer-1",
+    "label": "Limited Offers",
+    "title": "Buy 1, Get 1 Free Attractions",
+    "cta": "View More",
+    "image": "/images/promo-2.png",
+    "tone": "sand"
+  },
+  {
+    "id": "limited-offer-2",
+    "label": "Limited Offers",
+    "title": "Buy 1, Get 1 Free Attractions",
+    "cta": "View More",
+    "image": "/images/promo-3.png",
+    "tone": "light"
+  }
+]

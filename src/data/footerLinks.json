@@ -1,0 +1,17 @@
+{
+  "company": [
+    { "label": "About Us", "href": "/about" },
+    { "label": "Community Blog", "href": "/blog" },
+    { "label": "Jobs & Careers", "href": "/careers" },
+    { "label": "Contact Us", "href": "/contact" },
+    { "label": "Our Awards", "href": "/awards" }
+  ],
+  "services": [
+    { "label": "Tour Guide", "href": "/tours" },
+    { "label": "Tour Booking", "href": "/tours" },
+    { "label": "Hotel Booking", "href": "/hotels" },
+    { "label": "Ticket Booking", "href": "/tickets" },
+    { "label": "Rental Services", "href": "/rentals" }
+  ]
+}
+
