@@ -1,13 +1,14 @@
 import navLinks from "@/data/navLinks.json";
 import Button from "@/components/ui/Button";
 import { IconSearch } from "@/components/ui/Icon";
+import Image from "next/image";
 
 export default function Navbar() {
   return (
     <header className="full-bleed relative z-20">
-      <div className="bg-[#1f2a44] text-white/80">
+      <div className="bg-[#1f2a44] text-white/80 text-center">
         <div className="mx-auto max-w-7xl px-4 md:px-8">
-          <div className="flex h-9 items-center justify-end text-[11px]">
+          <div className="flex h-9 items-center justify-center text-[11px]">
             Autodesigner 2.0 is here. The most popular AI generator just got even
             better!
           </div>
@@ -19,9 +20,16 @@ export default function Navbar() {
           <div className="flex h-16 items-center justify-between gap-4">
             <a
               href="#"
-              className="text-white font-semibold tracking-tight text-lg"
+              className="flex items-left -ml-20"
             >
-              tripbooking.ai
+              <Image
+                src="/images/Tripbook-ai.png"
+                alt="tripbooking.ai"
+                width={200}
+                height={50}
+                className="h-32 w-auto object-contain"
+                priority
+              />
             </a>
 
             <nav className="hidden items-center gap-6 text-sm text-white/80 md:flex">

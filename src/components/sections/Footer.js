@@ -63,7 +63,7 @@ const socials = [
 
 export default function Footer() {
   return (
-    <footer className="full-bleed bg-[#1a3faa] text-white">
+    <footer className="full-bleed bg-[#0640C3] text-white">
       <div className="mx-auto max-w-7xl px-4 md:px-8">
 
         {/* ── main grid ── */}
@@ -71,7 +71,13 @@ export default function Footer() {
 
           {/* col 1 — brand */}
           <div>
-            <p className="text-lg font-extrabold tracking-tight">tripbooking.ai</p>
+            <Image
+              src="/images/Footer-logo.png"
+              alt="tripbooking.ai"
+              width={350}
+              height={48}
+              className="h-22 w-auto object-contain -mt-8"
+            />
             <p className="mt-4 text-sm leading-relaxed text-white/70">
               Dive into local recommendations for a truly authentic experience.
             </p>

@@ -52,7 +52,7 @@ export default function TourCard({ badge, title, location, meta, price, image })
       </div>
 
       {/* ── Content Section ── */}
-      <div className="relative -mt-8 flex flex-1 flex-col rounded-t-[2rem] bg-white p-6 shadow-[0_-12px_24px_-10px_rgba(0,0,0,0.05)]">
+      <div className="relative -mt-8 flex flex-1 flex-col rounded-t-[2rem] bg-gray-100 p-6 shadow-[0_-12px_24px_-10px_rgba(0,0,0,0.05)]">
         <div className="flex-1">
           <h3 className="text-xl font-bold tracking-tight text-slate-800 transition-colors group-hover:text-blue-600">
             {title}

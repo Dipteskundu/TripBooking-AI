@@ -81,48 +81,7 @@ export default function CTASection() {
           </div>
         </div>
 
-        {/* â”€â”€ payment marquee strip â”€â”€ */}
-        <div className="mt-10 overflow-hidden py-8">
-          {/* fade edges */}
-          <div className="relative">
-            <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-24 bg-gradient-to-r from-white to-transparent" />
-            <div className="pointer-events-none absolute inset-y-0 right-0 z-10 w-24 bg-gradient-to-l from-white to-transparent" />
-
-            {/* scrolling track — items duplicated for seamless loop */}
-            <div className="animate-marquee items-center gap-14 py-4">
-
-              {/* â”€â”€ set 1 â”€â”€ */}
-              <div className="flex shrink-0 items-center gap-14 pr-14">
-                <Image src="/images/21 â†’ paypal.png.png" alt="PayPal" width={90} height={28} className="h-7 w-auto object-contain" />
-                <span className="text-xl font-extrabold tracking-tight text-[#635bff]">stripe</span>
-                <span className="flex items-center gap-1.5 text-base font-bold text-slate-700">
-                  <span className="inline-flex h-5 w-5 items-center justify-center rounded-full bg-orange-500 text-[10px] font-black text-white">P</span>
-                  Payoneer
-                </span>
-                <Image src="/images/21 â†’ visa.png.png" alt="VISA" width={70} height={28} className="h-7 w-auto object-contain" />
-                <Image src="/images/21 â†’ cashapp.png.png" alt="Cash App" width={90} height={28} className="h-7 w-auto object-contain" />
-                <Image src="/images/21 â†’ bitcoin.png.png" alt="Bitcoin" width={90} height={28} className="h-7 w-auto object-contain" />
-                <Image src="/images/21 â†’ discover.png.png" alt="Discover" width={90} height={28} className="h-7 w-auto object-contain" />
-              </div>
-
-              {/* â”€â”€ set 2 (duplicate for seamless loop) â”€â”€ */}
-              <div className="flex shrink-0 items-center gap-14 pr-14">
-                <Image src="/images/21 â†’ paypal.png.png" alt="PayPal" width={90} height={28} className="h-7 w-auto object-contain" />
-                <span className="text-xl font-extrabold tracking-tight text-[#635bff]">stripe</span>
-                <span className="flex items-center gap-1.5 text-base font-bold text-slate-700">
-                  <span className="inline-flex h-5 w-5 items-center justify-center rounded-full bg-orange-500 text-[10px] font-black text-white">P</span>
-                  Payoneer
-                </span>
-                <Image src="/images/21 â†’ visa.png.png" alt="VISA" width={70} height={28} className="h-7 w-auto object-contain" />
-                <Image src="/images/21 â†’ cashapp.png.png" alt="Cash App" width={90} height={28} className="h-7 w-auto object-contain" />
-                <Image src="/images/21 â†’ bitcoin.png.png" alt="Bitcoin" width={90} height={28} className="h-7 w-auto object-contain" />
-                <Image src="/images/21 â†’ discover.png.png" alt="Discover" width={90} height={28} className="h-7 w-auto object-contain" />
-              </div>
-
-            </div>
-          </div>
-        </div>
       </div>
     </section>
   );
-}
+} 

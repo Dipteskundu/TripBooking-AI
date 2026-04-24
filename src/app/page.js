@@ -7,6 +7,7 @@ import FeaturedTours from "@/components/sections/FeaturedTours";
 import TopHotels from "@/components/sections/TopHotels";
 import CTASection from "@/components/sections/CTASection";
 import Footer from "@/components/sections/Footer";
+import PaymentPartners from "@/components/sections/PaymentPartners";
 
 export default function Home() {
   return (
@@ -23,6 +24,7 @@ export default function Home() {
       <FeaturedTours />
       <TopHotels />
       <CTASection />
+      <PaymentPartners />
       <Footer />
     </main>
   );
