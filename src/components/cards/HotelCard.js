@@ -13,10 +13,10 @@ function IconPin(props) {
 
 export default function HotelCard({ title, location, price, rating, image }) {
   return (
-    <div className="group relative overflow-hidden rounded-3xl bg-[#dbeeff] shadow-sm transition-shadow hover:shadow-lg">
+    <div className="group relative flex h-full flex-col overflow-hidden rounded-3xl bg-white shadow-sm transition-shadow hover:shadow-lg">
 
       {/* ── image — top portion ── */}
-      <div className="relative h-60 w-full overflow-hidden">
+      <div className="relative h-60 w-full shrink-0 overflow-hidden">
         <Image
           src={image}
           alt={title}

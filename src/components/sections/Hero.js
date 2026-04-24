@@ -18,7 +18,7 @@ export default function Hero() {
         {/* Bottom fade to blend with SearchBar section */}
         <div className="pointer-events-none absolute inset-x-0 bottom-0 h-64 bg-gradient-to-b from-transparent to-[#eef2ff]" />
 
-        <div className="relative mx-auto flex h-full max-w-7xl flex-col items-center justify-center px-4 pt-16 text-center md:px-8">
+        <div className="relative mx-auto flex h-full max-w-7xl flex-col items-center justify-center px-4 pt-20 lg:pt-1 text-center md:px-8">
           <div className="mb-8 inline-flex items-center gap-2 rounded-full bg-amber-400 px-6 py-2.5 text-sm font-semibold text-white shadow-[0_8px_30px_rgb(0,0,0,0.12)] transition-transform hover:scale-105">
              <span className="text-lg">🌍</span>
              Explore the world

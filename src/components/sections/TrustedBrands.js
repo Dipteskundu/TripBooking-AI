@@ -15,8 +15,8 @@ export default function TrustedBrands() {
           </p>
         </div>
 
-        {/* Right — logo cards in a single row */}
-        <div className="flex items-center gap-1.5 lg:gap-2 mr-3">
+        {/* Right — logo cards */}
+        <div className="mt-8 flex flex-wrap items-center justify-center gap-3 lg:mt-0 lg:justify-end lg:gap-2">
 
           {/* CASA */}
           <div className="flex h-10 w-[100px] shrink-0 items-center justify-center rounded-lg bg-white px-2.5 py-1.5 shadow-sm ring-1 ring-slate-100">
