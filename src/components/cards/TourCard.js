@@ -1,4 +1,7 @@
+"use client";
+
 import Image from "next/image";
+import { motion } from "framer-motion";
 import Button from "@/components/ui/Button";
 
 /* ── Icons ── */
@@ -35,7 +38,11 @@ export default function TourCard({ badge, title, location, meta, price, image })
   const [duration, guests] = meta ? meta.split("•").map((s) => s.trim()) : ["", ""];
 
   return (
-    <div className="group relative flex flex-col overflow-hidden rounded-[2rem] border border-slate-100 bg-slate-50 transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl hover:shadow-slate-200/50">
+    <motion.div 
+      whileHover={{ scale: 1.04 }}
+      transition={{ type: "spring", stiffness: 200 }}
+      className="group relative flex flex-col overflow-hidden rounded-[2rem] border border-slate-100 bg-slate-50 transition-all duration-300 hover:shadow-2xl hover:shadow-slate-200/50"
+    >
       
       {/* ── Image Section ── */}
       <div className="relative aspect-[4/3] w-full overflow-hidden">
@@ -93,6 +100,6 @@ export default function TourCard({ badge, title, location, meta, price, image })
           </Button>
         </div>
       </div>
-    </div>
+    </motion.div>
   );
 }

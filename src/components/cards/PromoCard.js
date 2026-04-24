@@ -1,6 +1,9 @@
+"use client";
+
 import Image from "next/image";
 import { IconArrowRight } from "@/components/ui/Icon";
 import { cn } from "@/lib/cn";
+import { motion } from "framer-motion";
 
 export default function PromoCard({ title, cta, image, tone = "light", label }) {
   const isBlue = tone === "blue";
@@ -8,7 +11,9 @@ export default function PromoCard({ title, cta, image, tone = "light", label }) 
   const isLight = tone === "light";
 
   return (
-    <div
+    <motion.div
+      whileHover={{ scale: 1.04 }}
+      transition={{ type: "spring", stiffness: 200 }}
       className={cn(
         "group relative overflow-hidden rounded-2xl h-52",
         isBlue && "bg-blue-600",
@@ -22,7 +27,7 @@ export default function PromoCard({ title, cta, image, tone = "light", label }) 
           src={image}
           alt={title}
           fill
-          className="object-cover transition-transform duration-500 group-hover:scale-105"
+          className="object-cover transition-transform duration-500 group-hover:scale-110"
           sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
         />
       )}
@@ -33,7 +38,7 @@ export default function PromoCard({ title, cta, image, tone = "light", label }) 
             src={image}
             alt=""
             fill
-            className="object object-right transition-transform duration-500 group-hover:scale-105"
+            className="object object-right transition-transform duration-500 group-hover:scale-110"
             sizes="33vw"
           />
           {/* fade edge so image blends into bg colour on the right */}
@@ -47,7 +52,7 @@ export default function PromoCard({ title, cta, image, tone = "light", label }) 
             src={image}
             alt=""
             fill
-            className="object-cover object-left transition-transform duration-500 group-hover:scale-105"
+            className="object-cover object-left transition-transform duration-500 group-hover:scale-110"
             sizes="33vw"
           />
           {/* fade edge so image blends into bg colour on the left */}
@@ -110,6 +115,6 @@ export default function PromoCard({ title, cta, image, tone = "light", label }) 
           </span>
         </button>
       </div>
-    </div>
+    </motion.div>
   );
 }

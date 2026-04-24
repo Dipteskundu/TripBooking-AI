@@ -1,4 +1,6 @@
-import Image from "next/image";
+"use client";
+import { motion, useReducedMotion } from "framer-motion";
+import { buttonMotion } from "@/lib/motion";
 
 function AppleIcon(props) {
   return (
@@ -18,11 +20,23 @@ function PlayIcon(props) {
 }
 
 export default function CTASection() {
+  const reducedMotion = useReducedMotion();
+
   return (
     <section className="full-bleed py-10 md:py-14 bg-white">
-      <div className="mx-auto max-w-7xl px-4 md:px-8">
+      <motion.div 
+        initial={{ opacity: 0, y: 40 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.5 }}
+        viewport={{ once: true }}
+        className="mx-auto max-w-7xl px-4 md:px-8"
+      >
         {/* blue banner */}
-        <div className="relative overflow-hidden rounded-3xl bg-blue-600 px-8 py-12 md:px-14 md:py-16">
+        <motion.div
+          whileHover={reducedMotion ? undefined : { scale: 1.01 }}
+          transition={{ type: "spring", stiffness: 220, damping: 26 }}
+          className="relative overflow-hidden rounded-3xl bg-blue-600 px-8 py-12 md:px-14 md:py-16"
+        >
 
           {/* decorative glowing circle — right side */}
           <div
@@ -51,9 +65,10 @@ export default function CTASection() {
             {/* store buttons */}
             <div className="mt-7 flex flex-wrap gap-3">
               {/* Apple Store */}
-              <button
+              <motion.button
                 type="button"
                 className="inline-flex items-center gap-3 rounded-xl border border-white/20 bg-white px-5 py-3 text-slate-900 transition-colors hover:bg-white/90"
+                {...(reducedMotion ? {} : buttonMotion)}
               >
                 <AppleIcon className="h-5 w-5 shrink-0" />
                 <span className="text-left leading-tight">
@@ -62,12 +77,13 @@ export default function CTASection() {
                   </span>
                   <span className="block text-sm font-bold">Apple Store</span>
                 </span>
-              </button>
+              </motion.button>
 
               {/* Google Play */}
-              <button
+              <motion.button
                 type="button"
                 className="inline-flex items-center gap-3 rounded-xl border border-white/20 bg-white px-5 py-3 text-slate-900 transition-colors hover:bg-white/90"
+                {...(reducedMotion ? {} : buttonMotion)}
               >
                 <PlayIcon className="h-5 w-5 shrink-0" />
                 <span className="text-left leading-tight">
@@ -76,12 +92,12 @@ export default function CTASection() {
                   </span>
                   <span className="block text-sm font-bold">Google Play</span>
                 </span>
-              </button>
+              </motion.button>
             </div>
           </div>
-        </div>
+        </motion.div>
 
-      </div>
+      </motion.div>
     </section>
   );
 } 

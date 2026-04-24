@@ -12,4 +12,3 @@ export default function Button({ as: Comp = "button", className, ...props }) {
     />
   );
 }
-

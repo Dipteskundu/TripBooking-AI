@@ -1,6 +1,9 @@
+"use client";
+
 import Image from "next/image";
 import Button from "@/components/ui/Button";
 import RatingStars from "@/components/ui/RatingStars";
+import { motion } from "framer-motion";
 
 function IconPin(props) {
   return (
@@ -13,7 +16,11 @@ function IconPin(props) {
 
 export default function HotelCard({ title, location, price, rating, image }) {
   return (
-    <div className="group relative flex h-full flex-col overflow-hidden rounded-3xl bg-white shadow-sm transition-shadow hover:shadow-lg">
+    <motion.div 
+      whileHover={{ scale: 1.04 }}
+      transition={{ type: "spring", stiffness: 200 }}
+      className="group relative flex h-full flex-col overflow-hidden rounded-3xl bg-white shadow-sm transition-shadow hover:shadow-lg"
+    >
 
       {/* ── image — top portion ── */}
       <div className="relative h-60 w-full shrink-0 overflow-hidden">
@@ -21,7 +28,7 @@ export default function HotelCard({ title, location, price, rating, image }) {
           src={image}
           alt={title}
           fill
-          className="object-cover transition-transform duration-500 group-hover:scale-105"
+          className="object-cover transition-transform duration-500 group-hover:scale-110"
           sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
         />
       </div>
@@ -53,7 +60,6 @@ export default function HotelCard({ title, location, price, rating, image }) {
           </Button>
         </div>
       </div>
-
-    </div>
+    </motion.div>
   );
 }

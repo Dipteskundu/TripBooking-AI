@@ -1,4 +1,8 @@
+"use client";
+
 import { IconCalendar, IconChevronDown, IconMapPin, IconSearch, IconUsers } from "@/components/ui/Icon";
+import { motion, useReducedMotion } from "framer-motion";
+import { buttonMotion } from "@/lib/motion";
 
 /* ── Tours icon (compass/route) ── */
 function IconRoute(props) {
@@ -40,8 +44,15 @@ function Field({ icon: Icon, label, value }) {
 }
 
 export default function SearchBar() {
+  const reducedMotion = useReducedMotion();
+
   return (
-    <section className="relative z-30 -mt-16 px-4 md:-mt-20">
+    <motion.section
+      initial={{ opacity: 0, y: reducedMotion ? 0 : 50 }}
+      animate={{ opacity: 1, y: 0 }}
+      transition={{ duration: reducedMotion ? 0 : 0.5, ease: "easeOut", delay: 0.5 }}
+      className="relative z-30 -mt-16 px-4 md:-mt-20"
+    >
       <div className="mx-auto max-w-5xl">
         <div className="rounded-2xl bg-white px-4 pt-4 pb-4 shadow-[0_20px_60px_rgba(15,23,42,0.10)] ring-1 ring-slate-900/5 md:px-5 md:pt-5 md:pb-5">
 
@@ -98,18 +109,19 @@ export default function SearchBar() {
 
             {/* Search button */}
             <div className="mt-2 flex shrink-0 items-center px-1 md:mt-0 md:pl-2">
-              <button
+              <motion.button
                 type="button"
                 className="w-full flex items-center justify-center gap-2 rounded-full bg-blue-700 px-8 py-3.5 text-[15px] font-semibold text-white transition-colors hover:bg-blue-800 focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-400 md:w-auto"
+                {...buttonMotion}
               >
                 <IconSearch className="h-4 w-4" strokeWidth={2.5} />
                 Search
-              </button>
+              </motion.button>
             </div>
           </div>
 
         </div>
       </div>
-    </section>
+    </motion.section>
   );
 }
